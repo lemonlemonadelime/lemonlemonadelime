@@ -1,6 +1,6 @@
 ## Hi
 
-Hi im Lemon **(she/any)** I specialize in Game Development.
+Hi im Lemon **(she/any)** I am indie dev
 
 I mostly code in these languages:
 
